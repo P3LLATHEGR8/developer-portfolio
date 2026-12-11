@@ -6,6 +6,7 @@ export type Project = {
   technologies: string[];
   liveUrl: string;
   repositoryUrl: string;
+  caseStudyUrl?: string;
   preview: "atelier" | "slotly";
   previewLabel: string;
 };
@@ -20,6 +21,7 @@ export const projects: Project[] = [
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     liveUrl: "https://atelier-ecommerce-liart.vercel.app/",
     repositoryUrl: "https://github.com/P3LLATHEGR8/atelier-ecommerce",
+    caseStudyUrl: "/projects/atelier",
     preview: "atelier",
     previewLabel: "Editorial storefront preview",
   },
@@ -32,6 +34,7 @@ export const projects: Project[] = [
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     liveUrl: "https://slotly-booking-two.vercel.app/",
     repositoryUrl: "https://github.com/P3LLATHEGR8/slotly-booking",
+    caseStudyUrl: "/projects/slotly",
     preview: "slotly",
     previewLabel: "Appointment booking preview",
   },

@@ -61,20 +61,20 @@ export default function SiteHeader() {
           className="hidden items-center gap-9 text-sm text-[#AAA2B8] md:flex"
         >
           {navigation.map((item) => (
-            <a
+            <Link
               key={item.label}
-              href={item.href}
+              href={`/${item.href}`}
               className="transition-colors hover:text-[#C4A7FF]"
             >
               {item.label}
-            </a>
+            </Link>
           ))}
-          <a
-            href="#contact"
+          <Link
+            href="/#contact"
             className="border-b border-[#A855F7] pb-1 text-[#F5F2FA] transition-colors hover:text-[#C4A7FF]"
           >
             Let&apos;s connect
-          </a>
+          </Link>
         </nav>
 
         <button
@@ -123,14 +123,14 @@ export default function SiteHeader() {
           className="mx-auto flex max-w-7xl flex-col"
         >
           {navigation.map((item) => (
-            <a
+            <Link
               key={item.label}
-              href={item.href}
+              href={`/${item.href}`}
               onClick={closeMenu}
               className="border-b border-[#242035] py-4 text-sm text-[#AAA2B8] transition-colors hover:text-[#C4A7FF]"
             >
               {item.label}
-            </a>
+            </Link>
           ))}
         </nav>
       </div>

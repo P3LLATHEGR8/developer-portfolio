@@ -1,5 +1,6 @@
 import type { Project } from "@/lib/projects";
 import ArrowIcon from "@/components/arrow-icon";
+import Link from "next/link";
 
 function AtelierPreview() {
   return (
@@ -92,7 +93,10 @@ function SlotlyPreview() {
 
 export default function ProjectCard({ project }: { project: Project }) {
   return (
-    <article className="group flex h-full flex-col border border-[#242035] bg-[#12101D] transition duration-300 hover:-translate-y-1 hover:border-[#A855F7]/60 hover:shadow-[0_24px_70px_rgba(76,29,149,0.2)]">
+    <article
+      id={`project-${project.name.toLowerCase()}`}
+      className="group flex h-full flex-col border border-[#242035] bg-[#12101D] transition duration-300 hover:-translate-y-1 hover:border-[#A855F7]/60 hover:shadow-[0_24px_70px_rgba(76,29,149,0.2)]"
+    >
       <div
         role="img"
         aria-label={project.previewLabel}
@@ -151,6 +155,16 @@ export default function ProjectCard({ project }: { project: Project }) {
         </ul>
 
         <div className="mt-7 flex flex-wrap gap-x-6 gap-y-3 border-t border-[#242035] pt-5">
+          {project.caseStudyUrl && (
+            <Link
+              href={project.caseStudyUrl}
+              aria-label={`Read the ${project.name} case study`}
+              className="inline-flex items-center gap-2 text-xs font-medium text-[#C4A7FF] transition-colors hover:text-[#F5F2FA]"
+            >
+              Read case study
+              <ArrowIcon />
+            </Link>
+          )}
           <a
             href={project.liveUrl}
             target="_blank"
