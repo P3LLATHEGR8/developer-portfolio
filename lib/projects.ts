@@ -7,7 +7,7 @@ export type Project = {
   liveUrl: string;
   repositoryUrl: string;
   caseStudyUrl?: string;
-  preview: "atelier" | "slotly";
+  preview: "atelier" | "slotly" | "reignvella";
   previewLabel: string;
 };
 
@@ -23,7 +23,7 @@ export const projects: Project[] = [
     repositoryUrl: "https://github.com/P3LLATHEGR8/atelier-ecommerce",
     caseStudyUrl: "/projects/atelier",
     preview: "atelier",
-    previewLabel: "Editorial storefront preview",
+    previewLabel: "ATELIER homepage screenshot",
   },
   {
     number: "02",
@@ -36,6 +36,19 @@ export const projects: Project[] = [
     repositoryUrl: "https://github.com/P3LLATHEGR8/slotly-booking",
     caseStudyUrl: "/projects/slotly",
     preview: "slotly",
-    previewLabel: "Appointment booking preview",
+    previewLabel: "SLOTLY homepage screenshot",
+  },
+  {
+    number: "03",
+    name: "Reignvella Suites & Apartments",
+    category: "E-menu website",
+    description:
+      "A digital menu for browsing food and drinks, building an order, and handing it off through WhatsApp.",
+    technologies: ["HTML5", "CSS3", "JavaScript"],
+    liveUrl: "https://thereignvellamenu.com/",
+    repositoryUrl: "https://github.com/P3LLATHEGR8/thereignvella-menu",
+    caseStudyUrl: "/projects/reignvella",
+    preview: "reignvella",
+    previewLabel: "Original Reignvella hero artwork",
   },
 ];

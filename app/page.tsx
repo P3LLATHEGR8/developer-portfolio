@@ -3,6 +3,7 @@ import Link from "next/link";
 import ArrowIcon from "@/components/arrow-icon";
 import ProjectCard from "@/components/project-card";
 import SectionHeading from "@/components/section-heading";
+import SocialLinks from "@/components/social-links";
 import { identity } from "@/lib/identity";
 import { projects } from "@/lib/projects";
 
@@ -195,8 +196,8 @@ export default function Home() {
             ))}
           </div>
           <p className="mt-6 text-xs leading-5 text-[#AAA2B8]">
-            Both projects are front-end demonstrations and do not process real
-            transactions or use a live booking backend.
+            ATELIER and SLOTLY are front-end demonstrations. Reignvella hands
+            orders off to WhatsApp rather than processing them on the site.
           </p>
         </div>
       </section>
@@ -325,6 +326,7 @@ export default function Home() {
             >
               {identity.email}
             </a>
+            <SocialLinks className="mt-4 flex-wrap" />
           </div>
           <Link
             href={identity.githubUrl}

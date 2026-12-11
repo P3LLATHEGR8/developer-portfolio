@@ -73,14 +73,6 @@ body {
   box-shadow: 0 0 34px rgba(168, 85, 247, 0.3);
 }
 
-.project-preview-slotly {
-  background-image: radial-gradient(
-    circle at 24% 48%,
-    rgba(168, 85, 247, 0.18),
-    transparent 44%
-  );
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

@@ -1,91 +1,61 @@
 import type { Project } from "@/lib/projects";
 import ArrowIcon from "@/components/arrow-icon";
 import Link from "next/link";
+import Image from "next/image";
 
 function AtelierPreview() {
   return (
-    <div className="project-preview-atelier flex h-full flex-col justify-between p-5 sm:p-7">
-      <div className="flex items-center justify-between border-b border-[#242035] pb-3 text-[8px] tracking-[0.18em] text-[#F5F2FA] sm:text-[10px]">
-        <span className="font-serif text-sm tracking-[0.22em] sm:text-base">
-          ATELIER
-        </span>
-        <span>FASHION STOREFRONT</span>
-      </div>
-      <div className="grid grid-cols-[1fr_0.7fr] items-end gap-3 sm:gap-6">
-        <div>
-          <p className="text-[7px] tracking-[0.2em] text-[#C4A7FF] sm:text-[9px]">
-            PRODUCT DISCOVERY
-          </p>
-          <p className="mt-2 font-serif text-3xl leading-[0.93] tracking-[-0.04em] text-[#F5F2FA] sm:mt-3 sm:text-5xl">
-            Browse the
-            <br />
-            collection.
-          </p>
-          <span className="mt-3 inline-block border-b border-[#C4A7FF] pb-1 text-[7px] tracking-[0.16em] text-[#F5F2FA] sm:mt-5 sm:text-[9px]">
-            EXPLORE THE COLLECTION
-          </span>
-        </div>
-        <div className="relative aspect-[0.78] overflow-hidden bg-[#242035]">
-          <div className="absolute -left-[20%] top-[15%] h-[95%] w-[100%] rotate-[-12deg] bg-gradient-to-br from-[#A855F7]/80 to-[#4D3769]" />
-          <div className="absolute left-[38%] top-[24%] h-[68%] w-[38%] rotate-[7deg] border border-[#C4A7FF]/45 bg-[#171322]/75" />
-          <span className="absolute bottom-2 right-2 font-mono text-[8px] text-white/85">
-            01 / EDIT
-          </span>
-        </div>
-      </div>
-      <div className="flex items-center justify-between border-t border-[#242035] pt-3 text-[7px] tracking-[0.16em] text-[#AAA2B8] sm:text-[9px]">
-        <span>SHOPPING BAG</span>
-        <span>01 - 04</span>
-      </div>
-    </div>
+    <Image
+      src="/images/projects/atelier/homepage.png"
+      alt="ATELIER homepage showing its fashion storefront and collection link."
+      fill
+      sizes="(max-width: 1024px) 100vw, 40vw"
+      className="object-contain"
+    />
   );
 }
 
 function SlotlyPreview() {
   return (
-    <div className="project-preview-slotly flex h-full flex-col p-5 sm:p-7">
-      <div className="flex items-center justify-between border-b border-white/15 pb-3 text-[8px] tracking-[0.16em] text-white/75 sm:text-[10px]">
-        <span className="font-semibold tracking-[0.2em] text-white">SLOTLY</span>
-        <span>APPOINTMENT BOOKING</span>
+    <Image
+      src="/images/projects/slotly/slotly-homepage.png"
+      alt="SLOTLY homepage showing its appointment booking introduction and sample booking flow."
+      fill
+      sizes="(max-width: 1024px) 100vw, 40vw"
+      className="object-contain"
+    />
+  );
+}
+
+function ReignvellaPreview() {
+  return (
+    <div className="relative flex h-full flex-col justify-between p-5 sm:p-7">
+      <Image
+        src="/images/projects/reignvella/hero-section.webp"
+        alt=""
+        fill
+        sizes="(max-width: 1024px) 100vw, 40vw"
+        className="object-cover"
+      />
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 bg-gradient-to-t from-[#18362F]/80 via-[#18362F]/15 to-[#18362F]/10"
+      />
+      <div className="relative z-10 flex items-center justify-between border-b border-white/25 pb-3 text-[8px] tracking-[0.16em] text-white/85 sm:text-[10px]">
+        <span className="font-serif text-sm tracking-[0.08em] sm:text-base">
+          THE REIGNVELLA
+        </span>
+        <span>SUITES &amp; APARTMENTS MENU</span>
       </div>
-      <div className="my-auto grid grid-cols-[0.65fr_1fr] items-center gap-3 sm:gap-6">
-        <div className="relative aspect-square">
-          <div className="absolute inset-[8%] rounded-full border border-[#C4A7FF]/50" />
-          <div className="absolute inset-[21%] rounded-full border border-white/20" />
-          <div className="purple-glow absolute inset-[34%] rounded-full bg-[#A855F7]" />
-          <span className="absolute left-0 top-[22%] text-[7px] tracking-[0.15em] text-white/60 sm:text-[9px]">
-            SELECT
-          </span>
-          <span className="absolute bottom-[13%] right-0 text-[7px] tracking-[0.15em] text-white/60 sm:text-[9px]">
-            BOOK
-          </span>
-        </div>
-        <div className="rounded-sm border border-[#242035] bg-[#12101D] p-3 shadow-xl sm:p-5">
-          <p className="text-[7px] font-medium tracking-[0.15em] text-[#C4A7FF] sm:text-[9px]">
-            DEMO BOOKING FLOW
-          </p>
-          <p className="mt-2 text-sm font-medium leading-tight tracking-[-0.03em] text-[#F5F2FA] sm:mt-3 sm:text-xl">
-            Booking details
-          </p>
-          <div className="mt-3 space-y-2 border-t border-[#242035] pt-2.5 text-[8px] text-[#AAA2B8] sm:mt-4 sm:pt-3 sm:text-[10px]">
-            <div className="flex items-center justify-between">
-              <span>Service</span>
-              <span className="h-1.5 w-10 bg-[#C4A7FF]/35" />
-            </div>
-            <div className="flex items-center justify-between">
-              <span>Provider</span>
-              <span className="h-1.5 w-8 bg-[#C4A7FF]/35" />
-            </div>
-          </div>
-          <div className="mt-2 flex items-center gap-2 text-[7px] text-[#C4A7FF] sm:text-[9px]">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#A855F7]" />
-            SELECT A TIME
-          </div>
-        </div>
-      </div>
-      <div className="flex items-center justify-between border-t border-[#242035] pt-3 text-[7px] tracking-[0.16em] text-[#AAA2B8] sm:text-[9px]">
-        <span>APPOINTMENT BOOKING</span>
-        <span>FRONT-END DEMO</span>
+      <div className="relative z-10">
+        <p className="font-mono text-[7px] tracking-[0.16em] text-[#FFDF00] sm:text-[9px]">
+          ORIGINAL HERO ARTWORK
+        </p>
+        <p className="mt-2 max-w-[16rem] font-serif text-3xl leading-[0.95] tracking-[-0.035em] text-white sm:text-5xl">
+          Good meals
+          <br />
+          generously served.
+        </p>
       </div>
     </div>
   );
@@ -101,18 +71,26 @@ export default function ProjectCard({ project }: { project: Project }) {
         role="img"
         aria-label={project.previewLabel}
         className={`relative aspect-[1.42] overflow-hidden ${
-          project.preview === "atelier"
-            ? "bg-[#191526]"
-            : "bg-[#171322]"
+          project.preview === "reignvella"
+            ? "bg-[#18362F]"
+            : project.preview === "atelier"
+              ? "bg-[#F5F2F0]"
+              : "bg-[#F8FAF9]"
         }`}
       >
-        <div aria-hidden="true" className="absolute inset-0">
-          {project.preview === "atelier" ? <AtelierPreview /> : <SlotlyPreview />}
-        </div>
-        <div
-          aria-hidden="true"
-          className="technical-grid pointer-events-none absolute inset-0 z-10 opacity-30"
-        />
+        {project.preview === "atelier" ? (
+          <AtelierPreview />
+        ) : project.preview === "slotly" ? (
+          <SlotlyPreview />
+        ) : (
+          <>
+            <ReignvellaPreview />
+            <div
+              aria-hidden="true"
+              className="technical-grid pointer-events-none absolute inset-0 z-10 opacity-30"
+            />
+          </>
+        )}
         <span className="absolute bottom-3 left-3 border border-[#242035] bg-[#12101D]/95 px-2.5 py-1.5 font-mono text-[8px] uppercase tracking-[0.12em] text-[#F5F2FA] sm:bottom-4 sm:left-4 sm:text-[9px]">
           {project.previewLabel}
         </span>
