@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { identity } from "@/lib/identity";
 
@@ -43,9 +44,14 @@ export default function SiteHeader() {
           onClick={closeMenu}
           className="group flex min-w-0 items-center gap-3"
         >
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center bg-gradient-to-br from-[#A855F7] to-[#C4A7FF] text-[10px] font-semibold tracking-tight text-[#08070D] transition-all duration-200 group-hover:shadow-[0_0_22px_rgba(168,85,247,0.35)]">
-            OO
-          </span>
+          <Image
+            src="/images/profile/oluwashina-headshot.jpg"
+            alt="Oluwashina Olamoyegun"
+            width={36}
+            height={36}
+            sizes="36px"
+            className="h-9 w-9 shrink-0 rounded-full border border-[#A855F7]/70 object-cover object-center transition-shadow duration-200 group-hover:shadow-[0_0_22px_rgba(168,85,247,0.35)]"
+          />
           <span className="flex min-w-0 flex-col gap-0.5">
             <span className="truncate text-[10px] font-semibold tracking-[0.08em] text-[#F5F2FA] sm:text-xs">
               {identity.name}
